@@ -369,10 +369,6 @@ export type Post = {
   };
 };
 
-/** ISO timestamp for `hours` hours before the page was loaded, for mock timestamps. */
-const hoursAgo = (hours: number) =>
-  new Date(Date.now() - hours * 60 * 60 * 1000).toISOString();
-
 // Mock feed data, used until posts come from the backend.
 // ConnTree's account and Sadiq's are real. Every other account is made up, and
 // the avatars, images and clips under /mock were drawn for this file.
@@ -717,7 +713,7 @@ export const posts: Post[] = [
     content:
       "Before and after of the onboarding flow I redesigned this week. Fewer steps, clearer copy, and the drop-off on the second screen is gone.",
     media: ["/mock/posts/femi-before.svg", "/mock/posts/femi-after.svg"],
-    createdAt: hoursAgo(3),
+    createdAt: "2026-11-11T14:40:00Z",
     engagement: {
       likes: 9400,
       comments: 88,
@@ -736,7 +732,7 @@ export const posts: Post[] = [
     },
     content:
       "This is exactly what the creator economy needs! Looking forward to seeing how this evolves.",
-    createdAt: hoursAgo(1),
+    createdAt: "2026-11-12T08:15:00Z",
     engagement: {
       likes: 16200,
       comments: 132,

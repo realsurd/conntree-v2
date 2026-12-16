@@ -3,7 +3,7 @@ import { formatCount } from "@/utils/format";
 import { AwardIcon } from "./icons";
 
 // Figma's "Orange linear" gradient, used for the reward figure.
-const ORANGE_GRADIENT =
+export const ORANGE_GRADIENT =
   "linear-gradient(255.59deg, #FB8500 8.38%, #FB8500 13.58%, #FB8500 18.78%, #FF8C0B 23.99%, #FF8B07 29.19%, #FC8A09 34.39%, #FB8B0C 39.59%, #FC8F14 44.79%, #FF8F11 50%, #FF931A 55.2%, #F89525 60.4%, #FF9721 65.6%, #FF931A 70.8%, #F58C02 76%, #FF9317 81.21%, #FF8F11 86.41%, #FFA138 91.61%)";
 
 interface Props {
