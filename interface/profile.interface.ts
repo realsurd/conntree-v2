@@ -83,3 +83,21 @@ export interface IProfileSummary {
   /** Total rewards earned. null when the figure is not known. */
   rewards: number | null;
 }
+
+/** One point on a profile chart: its axis label and value. */
+export interface IAnalyticsPoint {
+  label: string;
+  value: number;
+}
+
+/** Figures for the profile's Analytics tab. */
+export interface IProfileAnalytics {
+  /** Likes, comments and reposts received this month and the month before. */
+  engagement: { thisMonth: number; lastMonth: number | null };
+  /** Engagement received on each of the last seven days, oldest first. */
+  weeklyEngagement: IAnalyticsPoint[];
+  /** Rewards earned per month, oldest first; the last entry is this month. */
+  monthlyRewards: IAnalyticsPoint[];
+  /** Follower count at the end of each recent week; the last entry is now. */
+  followerGrowth: IAnalyticsPoint[];
+}
